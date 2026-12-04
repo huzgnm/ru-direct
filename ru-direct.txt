@@ -11,7 +11,7 @@ domain:xn--d1acj3b
 domain:xn--p1acf
 domain:xn--p1ai
 
-# === Ngân hàng / tài chính (356) ===
+# === Ngân hàng / tài chính (357) ===
 domain:2w.ru
 domain:4c.ru
 domain:4epenaxa.com
@@ -195,6 +195,7 @@ domain:okbank.ru
 domain:orbank.ru
 domain:otpbank.ru
 domain:payment.ru
+domain:payzonaecom.com
 domain:pervbank.ru
 domain:phoenix-ca.ru
 domain:pikhtabank.ru
