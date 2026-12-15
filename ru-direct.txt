@@ -1738,7 +1738,7 @@ domain:tak-pravilno.com
 domain:tomyo.app
 domain:ulyanovsk-sgo-cit73.ru
 
-# === Khác (công ty Nga, phần mềm, hosting...) (575) ===
+# === Khác (công ty Nga, phần mềm, hosting...) (580) ===
 domain:1c-bitrix.ru
 domain:21-school.ru
 domain:2gis.ae
@@ -2248,6 +2248,7 @@ domain:tildacdn.com
 domain:tildacdn.net
 domain:timeweb.cloud
 domain:timeweb.com
+domain:timeweb.org
 domain:timeweb.tech
 domain:timewebcloud.kz
 domain:tips.tips
@@ -2256,6 +2257,9 @@ domain:tokenator.top
 domain:ttc-net.ru
 domain:ttk.ru
 domain:ttkdv.ru
+domain:tw1.ru
+domain:tw1.su
+domain:twc1.net
 domain:twcstorage.ru
 domain:ucoz.ae
 domain:ucoz.club
@@ -2297,6 +2301,7 @@ domain:vladlink.ru
 domain:vscale.blog
 domain:vscale.io
 domain:vscale.ru
+domain:webtm.ru
 domain:whitesaas.com
 domain:whoosh-bike.ru
 domain:whoosh.bike
