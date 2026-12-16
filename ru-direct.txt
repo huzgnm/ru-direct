@@ -1738,7 +1738,8 @@ domain:tak-pravilno.com
 domain:tomyo.app
 domain:ulyanovsk-sgo-cit73.ru
 
-# === Khác (công ty Nga, phần mềm, hosting...) (580) ===
+# === Khác (công ty Nga, phần mềm, hosting...) (582) ===
+domain:1440.space
 domain:1c-bitrix.ru
 domain:21-school.ru
 domain:2gis.ae
@@ -1969,6 +1970,7 @@ domain:id.ru
 domain:ideco.dev
 domain:ideco.ru
 domain:idecosoftware.ru
+domain:imob.is
 domain:is74.ru
 domain:itirex.ru
 domain:jivo.chat
