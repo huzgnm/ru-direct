@@ -1469,7 +1469,7 @@ domain:xn--e1aapchhekkk.xn--p1ai
 domain:yota.ru
 domain:yotagamer.ru
 
-# === Báo chí / giải trí (216) ===
+# === Báo chí / giải trí (217) ===
 domain:1917live.red
 domain:1prime.ru
 domain:24h.tv
@@ -1672,6 +1672,7 @@ domain:tvigle.ru
 domain:ukraina.ru
 domain:vc.ru
 domain:viju.ru
+domain:volna.top
 domain:watchingthehawks.com
 domain:webtypikon.ru
 domain:worldcuprussia.com
