@@ -1717,7 +1717,7 @@ full:taxi.yandex.ru
 full:transport.mos.ru
 domain:tutu.ru
 
-# === Giáo dục (21) ===
+# === Giáo dục (22) ===
 domain:altaiobr04.ru
 domain:chelyabinsk-sgo-edu-74.ru
 domain:gramotei.online
@@ -1727,6 +1727,7 @@ domain:kartaslov.ru
 domain:mel.fm
 domain:melfm.ru
 domain:obr03.ru
+domain:omgtu.ru
 domain:pishi-pravilno.ru
 domain:pravilno-pishem.ru
 domain:setevoygorodkrasnodar.ru
