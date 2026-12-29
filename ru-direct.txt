@@ -1469,7 +1469,7 @@ domain:xn--e1aapchhekkk.xn--p1ai
 domain:yota.ru
 domain:yotagamer.ru
 
-# === Báo chí / giải trí (218) ===
+# === Báo chí / giải trí (221) ===
 domain:1917live.red
 domain:1prime.ru
 domain:24h.tv
@@ -1557,6 +1557,9 @@ domain:kinescopecdn.net
 domain:kinorium.com
 domain:kod.ru
 domain:ktech.team
+domain:li.ru
+domain:liveinternet.ru
+domain:mediametrics.ru
 domain:noticias-rt.com
 domain:notimundo.press
 domain:okko.sport
@@ -1741,7 +1744,7 @@ domain:tak-pravilno.com
 domain:tomyo.app
 domain:ulyanovsk-sgo-cit73.ru
 
-# === Khác (công ty Nga, phần mềm, hosting...) (582) ===
+# === Khác (công ty Nga, phần mềm, hosting...) (590) ===
 domain:1440.space
 domain:1c-bitrix.ru
 domain:21-school.ru
@@ -1809,6 +1812,7 @@ domain:bitrixsoft.com
 domain:bk6bba-resources.com
 domain:bk6bba-resources.ru
 domain:bkvet.ru
+domain:bonuscake.ru
 domain:botmechanic.io
 domain:callbackkiller.com
 domain:carrot-mail.io
@@ -1911,6 +1915,7 @@ domain:envycdp.com
 domain:envycdp.ru
 domain:envycrm.com
 domain:envyday.ru
+domain:eventtrace.ru
 domain:express.ms
 domain:f6.dev
 domain:f6.ru
@@ -2072,6 +2077,7 @@ domain:lovit.ru
 domain:mail-carrotquest.io
 domain:mcc250.pub.3gppnetwork.org
 full:mdr.ksn.kaspersky-labs.com
+domain:mediascope.net
 domain:megabitus.com
 domain:megamarket.ru
 domain:megamarket.tech
@@ -2156,6 +2162,7 @@ full:refresh-bkg.activation-v2.kaspersky.com
 domain:reg.cloud
 domain:reg.com
 domain:reg.ru
+domain:regprivate.ru
 domain:renins.com
 domain:renins.ru
 domain:restnproducts.ru
@@ -2258,6 +2265,7 @@ domain:timeweb.tech
 domain:timewebcloud.kz
 domain:tips.tips
 domain:tiwi.pro
+domain:tns-counter.ru
 domain:tokenator.top
 domain:ttc-net.ru
 domain:ttk.ru
@@ -2306,6 +2314,7 @@ domain:vladlink.ru
 domain:vscale.blog
 domain:vscale.io
 domain:vscale.ru
+domain:wavesend.ru
 domain:webtm.ru
 domain:whitesaas.com
 domain:whoosh-bike.ru
@@ -2317,7 +2326,9 @@ domain:xlnk.ms
 domain:xn--90absjljw3g.xn--p1ai
 domain:xn--90aefb9d.xn--p1ai
 domain:xn--90aijkdmaud0d.xn--p1ai
+domain:yadro.com
 domain:yadro.ru
+domain:yadrocom.ru
 domain:yourgood.app
 domain:zapishu.me
 domain:zarplata.ru
