@@ -11,7 +11,7 @@ domain:xn--d1acj3b
 domain:xn--p1acf
 domain:xn--p1ai
 
-# === Ngân hàng / tài chính (360) ===
+# === Ngân hàng / tài chính (361) ===
 domain:2w.ru
 domain:4c.ru
 domain:4epenaxa.com
@@ -347,6 +347,7 @@ domain:venets-bank.ru
 domain:vfbank.ru
 domain:vlb100.ru
 domain:vlbb.ru
+domain:vneshtbank.ru
 domain:vtb-direct.com
 domain:vtb-grants.fut.ru
 domain:vtb.com
