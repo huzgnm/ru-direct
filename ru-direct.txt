@@ -11,7 +11,7 @@ domain:xn--d1acj3b
 domain:xn--p1acf
 domain:xn--p1ai
 
-# === Ngân hàng / tài chính (361) ===
+# === Ngân hàng / tài chính (362) ===
 domain:2w.ru
 domain:4c.ru
 domain:4epenaxa.com
@@ -331,6 +331,7 @@ domain:tpension.ru
 domain:transstroybank.ru
 domain:travel-tec.ru
 domain:tsbnk.ru
+domain:tt.ru
 domain:ubrr.ru
 domain:ubs.com
 domain:umbank.ru
