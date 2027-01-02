@@ -1748,7 +1748,7 @@ domain:tak-pravilno.com
 domain:tomyo.app
 domain:ulyanovsk-sgo-cit73.ru
 
-# === Khác (công ty Nga, phần mềm, hosting...) (590) ===
+# === Khác (công ty Nga, phần mềm, hosting...) (591) ===
 domain:1440.space
 domain:1c-bitrix.ru
 domain:21-school.ru
@@ -1956,6 +1956,7 @@ domain:gismeteo.net
 domain:gismeteo.ru
 domain:gismeteo.st
 domain:gitverse.ru
+domain:glinka.app
 domain:goodline.info
 domain:goodline.ru
 domain:gptunnel.ru
